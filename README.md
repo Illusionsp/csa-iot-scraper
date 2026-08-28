@@ -16,6 +16,8 @@
 
 ## Output dashboard matches
 
+![Dashboard Screenshot](images/dashboard.png)
+
 - Certs per month by category (stacked bar)
 - Total items count
 - Types of products (donut)
